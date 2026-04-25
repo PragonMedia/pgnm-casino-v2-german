@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Casino</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <a href="#main" class="sr-only">Zum Inhalt springen</a>
+
+      <header class="site-header">
+        <div class="container">
+          <div class="site-header__inner">
+            <a href="index.html" class="site-logo" aria-label="Zur Startseite">
+              <img src="assets/logo.png" alt="Firmenlogo" />
+              <span class="site-logo__name" data-company-name>AUTO</span>
+            </a>
+            <div class="live-stat" aria-hidden="true">
+              <div class="live-stat__col">
+                <div class="live-stat__row">
+                  <span class="live-stat__dot"></span>
+                  <span class="live-stat__num">69</span>
+                </div>
+                <span class="live-stat__label">ONLINE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="container content">
+        <main class="main" id="main">
+          <div class="main__inner">
+            <section class="age-gate" aria-label="Altersverifizierung">
+              <div class="age-gate__panel">
+                <h1 class="age-gate__question">Sind Sie 18 Jahre oder älter?</h1>
+                <div class="age-gate__actions">
+                  <a
+                    id="continueClick"
+                    class="age-gate__btn age-gate__btn--yes"
+                    href="#"
+                    >Ja</a
+                  >
+                  <a class="age-gate__btn age-gate__btn--no" href="#age-restricted-modal"
+                    >Nein</a
+                  >
+                </div>
+              </div>
+            </section>
+            <div class="age-modal" id="age-restricted-modal" aria-hidden="true">
+              <a class="age-modal__backdrop" href="#main" aria-label="Modal schließen"></a>
+              <div
+                class="age-modal__dialog"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="age-modal-title"
+              >
+                <p class="age-modal__message" id="age-modal-title">
+                  Sie sind nicht alt genug
+                </p>
+                <a href="#main" class="age-modal__close">Schließen</a>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+
+      <footer class="site-footer">
+        <div class="site-footer__band">
+          <div class="container">
+            <div class="site-footer__grid">
+              <div class="site-footer__intro">
+                <div class="site-footer__badge" aria-hidden="true">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="49"
+                    height="49"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill="currentColor"
+                      d="M18,5h1V6a1,1,0,0,0,2,0V5h1a1,1,0,0,0,0-2H21V2a1,1,0,0,0-2,0V3H18a1,1,0,0,0,0,2ZM7,7V17a1,1,0,0,0,2,0V7A1,1,0,0,0,7,7ZM21.6,9a1,1,0,0,0-.78,1.18,9,9,0,1,1-7-7,1,1,0,1,0,.4-2A10.8,10.8,0,0,0,12,1,11,11,0,1,0,23,12a10.8,10.8,0,0,0-.22-2.2A1,1,0,0,0,21.6,9ZM11,9v1a3,3,0,0,0,.78,2A3,3,0,0,0,11,14v1a3,3,0,0,0,3,3h1a3,3,0,0,0,3-3V14a3,3,0,0,0-.78-2A3,3,0,0,0,18,10V9a3,3,0,0,0-3-3H14A3,3,0,0,0,11,9Zm5,6a1,1,0,0,1-1,1H14a1,1,0,0,1-1-1V14a1,1,0,0,1,1-1h1a1,1,0,0,1,1,1Zm0-6v1a1,1,0,0,1-1,1H14a1,1,0,0,1-1-1V9a1,1,0,0,1,1-1h1A1,1,0,0,1,16,9Z"
+                    />
+                  </svg>
+                </div>
+                <p class="site-footer__intro-text">
+                  Auto.com verbindet Sie mit den besten lizenzierten
+                  Online-Casinos mit hohen Bewertungen und attraktiven
+                  Willkommensboni fur neue Spieler. Wir prasentieren nur
+                  vertrauenswurdige Plattformen und sorgen so fur ein sicheres
+                  und unterhaltsames Spielerlebnis. Entdecken Sie die besten
+                  Casino-Angebote, vergleichen Sie Aktionen und starten Sie noch
+                  heute mit Vertrauen!
+                </p>
+              </div>
+              <nav class="site-footer__nav" aria-label="Footer-Links">
+                <ul>
+                  <li>
+                    <a href="about.html" class="site-footer__nav-item"
+                      >Uber uns</a
+                    >
+                  </li>
+                  <li>
+                    <a href="privacy.html" class="site-footer__nav-item"
+                      >Datenschutzrichtlinie</a
+                    >
+                  </li>
+                  <li>
+                    <a href="terms.html" class="site-footer__nav-item"
+                      >Allgemeine Geschaftsbedingungen</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="terms&amp;conditions.html"
+                      class="site-footer__nav-item"
+                      >Nutzungsbedingungen</a
+                    >
+                  </li>
+                  <li>
+                    <a href="disclaimer.html" class="site-footer__nav-item"
+                      >Haftungsausschluss</a
+                    >
+                  </li>
+                </ul>
+              </nav>
+              <div class="site-footer__trust">
+                <img
+                  src="https://spints.com/wp-content/uploads/2024/12/SRIJ-logo.png"
+                  width="82"
+                  height="40"
+                  alt="SRIJ"
+                />
+                <img
+                  src="https://spints.com/wp-content/uploads/2024/12/Begambleaware_logo-300x39-1.png"
+                  width="300"
+                  height="39"
+                  alt="BeGambleAware"
+                />
+              </div>
+            </div>
+            <div class="site-footer__disclaimer">
+              <p>
+                Spielen Sie verantwortungsvoll. Nur Spieler uber 18 Jahren
+                durfen die von uns empfohlenen Spiele spielen. Wenn Sie weitere
+                Fragen zu verantwortungsbewusstem Spielen oder Spielsucht haben,
+                kontaktieren Sie bitte die lokale Hilfsstelle |
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="site-footer__copy">
+          <div class="container">
+            <p>©2026 <span data-company-domain>AUTO.COM</span> CASINO-BONUSPORTAL</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  <script src="company-name.js"></script>
+</body>
+</html>
